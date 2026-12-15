@@ -3,8 +3,6 @@
 A small Java program that encrypts and decrypts a message with RSA-2048 and OAEP padding.
 Alice encrypts with Bob's public key, and only Bob's private key can decrypt it.
 
-This was a group project for my IS course (4 people). I did the encryption part,
-which is `EncryptionDemo.java`.
 
 ## What the program does
 1. Encrypts a message for Bob and prints the ciphertext in Base64
